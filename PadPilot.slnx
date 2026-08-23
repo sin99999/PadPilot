@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="PadPilot.csproj" />
+  <Project Path="PadPilot.Tests/PadPilot.Tests.csproj" />
+</Solution>

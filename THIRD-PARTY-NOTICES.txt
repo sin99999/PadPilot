@@ -1,0 +1,35 @@
+﻿THIRD-PARTY NOTICES / サードパーティーソフトウェアについて
+=============================================================
+
+PadPilot は、以下のソフトウェアおよび OS 機能を利用しています。
+各ソフトウェアの著作権は、それぞれの権利者に帰属します。
+This application uses the following software and OS features.
+
+-------------------------------------------------------------
+1. .NET / WPF
+-------------------------------------------------------------
+- 用途: アプリケーションの実行基盤と画面
+- ライセンス: MIT License（.NET）
+- 配布元: https://github.com/dotnet/runtime
+- WPF: https://github.com/dotnet/wpf
+
+実行には [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/10.0)
+が必要です（フレームワーク依存で公開した場合）。ランタイム自体は本リポジトリに含みません。
+
+-------------------------------------------------------------
+2. Windows / XInput / SendInput
+-------------------------------------------------------------
+- 用途: ゲームパッドの状態取得（XInput）と、キーボード／マウスの送信（SendInput）
+- ライセンス: Microsoft ソフトウェアライセンス条項（Windows の一部）
+- 配布元: Microsoft Windows SDK / 各 Windows バージョン
+
+XInput および Xbox は Microsoft の商標です。本ソフトは非公式です。
+
+-------------------------------------------------------------
+3. 開発時のみ（テスト、配布物には含めません）
+-------------------------------------------------------------
+- xunit — Apache License 2.0
+  https://github.com/xunit/xunit
+- Microsoft.NET.Test.Sdk / xunit.runner.visualstudio — Microsoft ソフトウェアライセンス条項
+- coverlet.collector — MIT License
+  https://github.com/coverlet-coverage/coverlet

@@ -1,0 +1,40 @@
+﻿## .NET
+bin/
+obj/
+[Bb]uild/
+[Ll]og/
+[Ll]ogs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+artifacts/
+.vs/
+*.DotSettings.user
+TestResults/
+*.DotCover
+*.coverage
+*.coveragexml
+*.nupkg
+project.lock.json
+project.fragment.lock.json
+*.pdb
+
+# Publish
+dist/
+publish/
+
+# Local / QA
+qa-*.png
+Thumbs.db
+.DS_Store
+.cursor/
+AGENTS.md
+.env
+*.env.local

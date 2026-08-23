@@ -1,0 +1,27 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <ApplicationTitle>PadPilot</ApplicationTitle>
+    <Product>PadPilot</Product>
+    <Description>ゲームパッドのキー割り当てツール</Description>
+    <Version>0.1.0</Version>
+    <Authors>PadPilot Project</Authors>
+    <Copyright>Copyright (c) 2026 PadPilot Project</Copyright>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <RootNamespace>PadPilot</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="PadPilot.Tests" />
+    <Compile Remove="PadPilot.Tests\**" />
+    <None Remove="PadPilot.Tests\**" />
+    <EmbeddedResource Remove="PadPilot.Tests\**" />
+    <Page Remove="PadPilot.Tests\**" />
+  </ItemGroup>
+
+</Project>
