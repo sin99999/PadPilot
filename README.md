@@ -70,7 +70,7 @@ GitHub Releases の Assets から **`PadPilot-{バージョン}.zip`**（例: `P
 | `THIRD-PARTY-NOTICES.txt` | 利用している第三者ソフトウェア |
 | `困ったとき.md` | 起動や送信で困ったとき |
 
-起動用の `起動.bat` は ZIP に含みません。`起動.bat` はソースから開発するとき用です。
+起動は `PadPilot.exe` です。
 
 <p align="right">(<a href="#top">トップへ</a>)</p>
 
@@ -148,8 +148,7 @@ Microsoft、Xbox、Steam、その他の商標は各権利者に帰属します�
 [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0) が必要です。こちらは開発者向けです。利用者は Releases の ZIP から `PadPilot.exe` を起動してください。
 
 ```powershell
-dotnet build PadPilot.slnx -c Debug
-.\起動.bat
+dotnet run --project PadPilot.csproj -c Debug
 ```
 
 テスト:

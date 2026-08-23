@@ -6,16 +6,13 @@
 
 exe を押しても窓が出ないときは、[.NET 10 Desktop Runtime（x64）](https://dotnet.microsoft.com/download/dotnet/10.0) が入っているか確認してください。SmartScreen の警告が出ることがあります。
 
-## 起動.bat を押しても何も起きない（ソースから動かすとき）
-
-先にビルドしてください。`起動.bat` は開発者向けです。
+## ソースから動かすとき、窓が出ない
 
 ```powershell
-dotnet build PadPilot.slnx -c Debug
-.\起動.bat
+dotnet run --project PadPilot.csproj -c Debug
 ```
 
-`PadPilot.exe が見つかりません` と出るときは、ビルドがまだです。.NET 10 SDK が入っているかも確認してください。
+[.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0) が入っているか確認してください。
 
 ## 「PadPilot はすでに起動しています」と出る
 

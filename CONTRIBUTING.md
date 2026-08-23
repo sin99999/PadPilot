@@ -15,7 +15,7 @@ PadPilot への関心ありがとうございます。
 ```powershell
 dotnet build PadPilot.slnx -c Debug
 dotnet test PadPilot.Tests\PadPilot.Tests.csproj -c Debug
-.\起動.bat
+dotnet run --project PadPilot.csproj -c Debug
 ```
 
 - 実行には Windows と [.NET 10 Desktop Runtime（x64）](https://dotnet.microsoft.com/download/dotnet/10.0) が必要です
