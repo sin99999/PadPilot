@@ -1,8 +1,14 @@
 ﻿# 困ったとき
 
-## 起動.bat を押しても何も起きない
+## 配布 ZIP の起動
 
-先にビルドしてください。
+`PadPilot.exe` をダブルクリックします。起動用の bat はありません。
+
+exe を押しても窓が出ないときは、[.NET 10 Desktop Runtime（x64）](https://dotnet.microsoft.com/download/dotnet/10.0) が入っているか確認してください。SmartScreen の警告が出ることがあります。
+
+## 起動.bat を押しても何も起きない（ソースから動かすとき）
+
+先にビルドしてください。`起動.bat` は開発者向けです。
 
 ```powershell
 dotnet build PadPilot.slnx -c Debug

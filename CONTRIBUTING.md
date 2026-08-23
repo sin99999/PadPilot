@@ -31,4 +31,4 @@ dotnet test PadPilot.Tests\PadPilot.Tests.csproj -c Debug
 - **git push** はソースを GitHub に送ることです。exe は自動では更新されません
 - **GitHub Releases** に zip を置くと、利用者がダウンロードできます
 - このツールに Web へのデプロイはありません
-- 利用向け zip を作るときは `scripts\publish.ps1` を使います
+- 利用向け zip を作るときは `scripts\publish.ps1` を使います。ZIP の起動は `PadPilot.exe` です
