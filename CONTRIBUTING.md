@@ -1,14 +1,14 @@
-﻿# Contributing
+﻿# 開発への参加
 
-PadPilot への関心ありがとうございます。
+PadPilot に関心をお寄せいただき、ありがとうございます。
 
-**改変・fork・プルリクエストは事前の許可なしで構いません。** issue や PR をそのまま送ってください。
+ソースコードの改変、フォーク、プルリクエストは、事前の許可なく行えます。GitHub の Issue およびプルリクエストとしてご提出ください。
 
-ソースコードの著作権は PadPilot Project に帰属します（[LICENSE](LICENSE) / MIT License）。利用・改変の条件は LICENSE に従ってください。
+ソースコードの著作権は PadPilot Project に帰属します（[LICENSE](LICENSE) / MIT License）。利用および改変の条件は LICENSE に従ってください。
 
 ## 報告
 
-再現手順・OS・コントローラーの種類を書いていただけると助かります。起動しないときは [docs/Troubleshooting.md](docs/Troubleshooting.md) もご覧ください。
+再現手順、オペレーティングシステム、コントローラーの種類を記載していただけると、調査が円滑になります。起動しないときは [docs/Troubleshooting.md](docs/Troubleshooting.md) もご覧ください。
 
 ## 開発
 
@@ -18,17 +18,17 @@ dotnet test PadPilot.Tests\PadPilot.Tests.csproj -c Debug
 dotnet run --project PadPilot.csproj -c Debug
 ```
 
-- 実行には Windows と [.NET 10 Desktop Runtime（x64）](https://dotnet.microsoft.com/download/dotnet/10.0) が必要です
-- `bin/`・`obj/`・`dist/`・個人の割り当てファイルはコミットしないでください
-- UI 文言・README は利用者向け（です・ます）でお願いします
+- 実行には Windows と [.NET 10 Desktop Runtime（x64）](https://dotnet.microsoft.com/download/dotnet/10.0) が必要です。
+- `bin/`、`obj/`、`dist/`、個人の割り当てファイルはコミットしないでください。
+- 利用者向けの画面文言および README は、ですます調で記載してください。
 
 ## プルリクエスト
 
-小さな差分を歓迎します。事前連絡は不要です。
+小さな差分を歓迎します。事前の連絡は不要です。
 
 ## 配布について
 
-- **git push** はソースを GitHub に送ることです。exe は自動では更新されません
-- **GitHub Releases** に zip を置くと、利用者がダウンロードできます
-- このツールに Web へのデプロイはありません
-- 利用向け zip を作るときは `scripts\publish.ps1` を使います。ZIP の起動は `PadPilot.exe` です
+- **git push** は、ソースコードを GitHub へ送ることです。実行ファイルは自動では更新されません。
+- **GitHub Releases** に ZIP を置くと、利用者がダウンロードできます。
+- 本ソフトウェアに、Web への公開（デプロイ）はありません。
+- 利用者向けの ZIP を作成するときは `scripts\publish.ps1` を使います。ZIP からの起動は `PadPilot.exe` です。

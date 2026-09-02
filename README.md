@@ -2,7 +2,7 @@
 
 <h1>PadPilot</h1>
 
-<p align="center"><strong>XInput 対応コントローラーの入力を、キーボードとマウスに割り当てる Windows 向けツールです（Microsoft / Xbox 非公式）</strong></p>
+<p align="center"><strong>XInput 対応コントローラーの入力を、キーボードとマウスに割り当てる Windows 向けツールです。Microsoft / Xbox の公式製品ではありません。</strong></p>
 
 <p align="center">
   <a href="https://github.com/sin99999/PadPilot/actions/workflows/ci.yml"><img src="https://github.com/sin99999/PadPilot/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
@@ -13,7 +13,7 @@
 <p align="center">
   <a href="https://github.com/sin99999/PadPilot/releases">ダウンロード（Releases）</a> ·
   <a href="docs/Troubleshooting.md">トラブルシューティング</a> ·
-  <a href="CONTRIBUTING.md">Contributing</a>
+  <a href="CONTRIBUTING.md">開発への参加</a>
 </p>
 
 ## 使用技術一覧
@@ -41,9 +41,9 @@
 
 ## PadPilot とは
 
-手元のゲームパッドを読んで、Windows にキーとマウス操作を送る小さなツールです。仮想コントローラー（ViGEm など）は使いません。
+手元のゲームパッドの入力を読み取り、Windows にキーおよびマウス操作を送ります。仮想コントローラー（ViGEm など）は使用しません。
 
-ソースの改変・fork は [LICENSE](LICENSE)（MIT）の範囲で自由です。著作権は PadPilot Project に帰属します。
+ソースコードの改変およびフォークは、[LICENSE](LICENSE)（MIT License）の範囲で自由に行えます。著作権は PadPilot Project に帰属します。
 
 <p align="right">(<a href="#top">トップへ</a>)</p>
 
@@ -51,24 +51,24 @@
 
 | 項目 | 要件 |
 |------|------|
-| OS | Windows 10 以降 |
-| ランタイム | [.NET 10 Desktop Runtime（x64）](https://dotnet.microsoft.com/download/dotnet/10.0)（未導入の場合は 1 回インストール） |
-| コントローラー | XInput 対応の 1 台目（Microsoft Xbox コントローラーなど） |
-| ネットワーク | 不要です。割り当て内容をネットに送りません |
+| オペレーティングシステム | Windows 10 以降です |
+| ランタイム | [.NET 10 Desktop Runtime（x64）](https://dotnet.microsoft.com/download/dotnet/10.0)（未導入の場合は、初回のみインストールが必要です） |
+| コントローラー | XInput 対応の 1 台目です（Microsoft Xbox コントローラーなど） |
+| ネットワーク | 不要です。割り当て内容をインターネットへ送信しません |
 
 <p align="right">(<a href="#top">トップへ</a>)</p>
 
 ## フォルダ構成（配布 ZIP）
 
-GitHub Releases の Assets から **`PadPilot-{バージョン}.zip`**（例: `PadPilot-0.1.0.zip`）をダウンロードして展開します。
+GitHub Releases の Assets から **`PadPilot-{バージョン}.zip`**（例: `PadPilot-0.1.0.zip`）をダウンロードし、展開してください。
 
 | パス | 内容 |
 |------|------|
-| `PadPilot.exe` | アプリ本体。これをダブルクリックして起動します |
-| `はじめにお読みください.txt` | 短い案内 |
-| `LICENSE` | MIT ライセンス |
-| `THIRD-PARTY-NOTICES.txt` | 利用している第三者ソフトウェア |
-| `困ったとき.md` | 起動や送信で困ったとき |
+| `PadPilot.exe` | アプリケーション本体です。ダブルクリックして起動します |
+| `はじめにお読みください.txt` | 短いご案内です |
+| `LICENSE` | MIT License です |
+| `THIRD-PARTY-NOTICES.txt` | 利用している第三者ソフトウェアの通知です |
+| `困ったとき.md` | 起動および送信でお困りのときの案内です |
 
 起動は `PadPilot.exe` です。
 
@@ -79,10 +79,10 @@ GitHub Releases の Assets から **`PadPilot-{バージョン}.zip`**（例: `P
 1. ZIP を任意のフォルダに展開します。
 2. `PadPilot.exe` をダブルクリックします。
 3. 割り当て欄をクリックし、キーを押すか、特殊な割り当てを選びます。空にするときは右クリックです。中央の丸は、機種によってはホームボタンに相当します。
-4. 「始動」で送信を開始します。「停止」で終了します。窓を閉じても送信は止まります。
-5. 画面下の言語から English を選べます。選んだ言語は次回も使われます。
+4. 「始動」で送信を開始します。「停止」で終了します。ウィンドウを閉じても送信は止まります。
+5. 画面下の言語から English を選べます。選んだ言語は次回も使用されます。
 
-配布 ZIP は未設定です。割り当ては使い始めてから `%AppData%\PadPilot\` に保存されます。
+配布 ZIP に個人の設定は含まれません。割り当ては、利用開始後に `%AppData%\PadPilot\` へ保存されます。
 
 <p align="right">(<a href="#top">トップへ</a>)</p>
 
@@ -103,31 +103,31 @@ GitHub Releases の Assets から **`PadPilot-{バージョン}.zip`**（例: `P
 | 割り当て | `%AppData%\PadPilot\mapping.json` |
 | 言語 | `%AppData%\PadPilot\settings.json` |
 
-エクスプローラーのアドレス欄に `%AppData%\PadPilot` と入れると開けます。ZIP の中には入れません。
+エクスプローラーのアドレス欄に `%AppData%\PadPilot` と入力すると開けます。配布 ZIP の中には保存しません。
 
 <p align="right">(<a href="#top">トップへ</a>)</p>
 
 ## 制限事項
 
-- XInput 非対応のコントローラーは使えません
+- XInput 非対応のコントローラーは使用できません
 - 接続されている 1 台目だけを対象にします
-- 同時に 2 つは起動できません（2 回目は案内して終了します。既存の窓は前面に出ません）
+- 同時に 2 つは起動できません（2 回目は案内を表示して終了します。既存のウィンドウは前面に出ません）
 - 割り当て欄のキー名は英語表記です（Space、Ctrl など）
 - 管理者権限で動いているアプリには、キーが届かないことがあります
-- 強制終了すると、キーが押されたままになることがあります。「停止」するか、窓を普通に閉じてください
-- コード署名はしていません。exe を配ると SmartScreen の警告が出ることがあります
+- 強制終了すると、キーが押されたままになることがあります。「停止」するか、ウィンドウを閉じてください
+- コード署名はしていません。実行ファイルを配布すると、SmartScreen の警告が表示されることがあります
 
 <p align="right">(<a href="#top">トップへ</a>)</p>
 
 ## 困ったとき
 
-[docs/Troubleshooting.md](docs/Troubleshooting.md) を見てください。
+[docs/Troubleshooting.md](docs/Troubleshooting.md) をご確認ください。
 
 <p align="right">(<a href="#top">トップへ</a>)</p>
 
 ## 免責・商標
 
-PadPilot は趣味の非公式ツールです。保証はありません。ご自身の責任で使ってください。
+PadPilot は趣味の非公式ツールです。保証はありません。ご自身の責任においてご利用ください。
 
 キーボードとマウス操作を Windows に送ります。オンラインゲームやチート対策のあるソフトでは、利用規約に反したり、利用を止められたりすることがあります。
 
@@ -137,15 +137,15 @@ Microsoft、Xbox、Steam、その他の商標は各権利者に帰属します�
 
 ## ライセンス
 
-[MIT License](LICENSE) です。著作権は PadPilot Project に帰属します。利用している第三者ソフトウェアは [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt) を見てください。
+[MIT License](LICENSE) です。著作権は PadPilot Project に帰属します。利用している第三者ソフトウェアについては、[THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt) をご確認ください。
 
-開発への参加は [CONTRIBUTING.md](CONTRIBUTING.md) を見てください。変更履歴は [CHANGELOG.md](CHANGELOG.md) です。
+開発への参加は [CONTRIBUTING.md](CONTRIBUTING.md) をご確認ください。変更履歴は [CHANGELOG.md](CHANGELOG.md) です。
 
 <p align="right">(<a href="#top">トップへ</a>)</p>
 
 ## ソースから動かす
 
-[.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0) が必要です。こちらは開発者向けです。利用者は Releases の ZIP から `PadPilot.exe` を起動してください。
+[.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0) が必要です。こちらは開発者向けです。ご利用者は Releases の ZIP から `PadPilot.exe` を起動してください。
 
 ```powershell
 dotnet run --project PadPilot.csproj -c Debug
@@ -157,13 +157,13 @@ dotnet run --project PadPilot.csproj -c Debug
 dotnet test PadPilot.Tests\PadPilot.Tests.csproj -c Debug
 ```
 
-配布 ZIP を出すとき:
+配布 ZIP を作成するとき:
 
 ```powershell
 .\scripts\publish.ps1
 ```
 
-出力は `dist\PadPilot\` と `dist\PadPilot-{バージョン}.zip` です。
+出力先は `dist\PadPilot\` および `dist\PadPilot-{バージョン}.zip` です。
 
 <p align="right">(<a href="#top">トップへ</a>)</p>
 
